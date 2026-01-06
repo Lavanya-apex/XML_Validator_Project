@@ -1,5 +1,5 @@
 /** @type {import('tailwindcss').Config} */
-export default {
+module.exports = {
   content: [
     "./index.html",
     "./src/**/*.{js,ts,jsx,tsx}",
@@ -7,6 +7,7 @@ export default {
   theme: {
     extend: {
       colors: {
+        // Shadcn UI variables
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
@@ -40,6 +41,8 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
+        // Your custom color
+        'apex-navy': '#333c4d',
       },
       borderRadius: {
         lg: "var(--radius)",
@@ -49,14 +52,4 @@ export default {
     },
   },
   plugins: [],
-}
-
-module.exports = {
-  theme: {
-    extend: {
-      colors: {
-        'apex-navy': '#333c4d',
-      },
-    },
-  },
 }
